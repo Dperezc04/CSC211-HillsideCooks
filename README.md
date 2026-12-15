@@ -11,6 +11,9 @@ At the University of Rochester, Hillside is one of the most accessible grocery o
 Solution:
 Through the app, students could search or browse grocery items and quickly see whether something is in stock. They can also receive recipe suggestions based on what is available to them and other personal preferences (e.g., budget, time availability, food taste. Browse, share, review, and save recipes created by students using Hillside ingredients is also an option.
 
+Design Implementation:
+Prior to building our final app, we used Figma in order to design a working prototype and use for usability testing. Then we decided to create this application using the same outline from our design.
+
 Coding Implementation:
 Using Xcode, iOS integrated IDE, we decided to build our app with the systems available UI kits. Using Xcodes built in intelligence system, 
 
